@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-15T21:05:00.000Z",
+  "updatedAt": "2026-12-18T22:55:00.000Z",
   "repo": "jasmah/christmas_market_2026",
   "branch": "main",
   "items": [
@@ -69,8 +69,8 @@
     {
       "id": "chk-10",
       "city": "Prague",
-      "title": "Charles Bridge at Dusk",
-      "desc": "Dec 23 lamplighter is an optional bonus: reconfirm timing and skip if arrival is delayed.",
+      "title": "Charles Bridge Dusk Gas-Lamp Stroll",
+      "desc": "Enjoy the glowing bridge lanterns at leisure (note: Prague moved the costumed lamplighter to Jan 9–31, 2027).",
       "checked": false
     },
     {
@@ -90,8 +90,8 @@
     {
       "id": "chk-13",
       "city": "Prague",
-      "title": "Old Town Square Christmas Tree",
-      "desc": "Enjoy the decorations; add a light show only if the 2026 programme confirms it.",
+      "title": "Old Town Tree Show (:30) & Dec 24 Mass",
+      "desc": "Half-hourly Cinderella tree light show (4:30–9:30 PM) + Dec 24 9:00 PM live Czech Christmas Mass.",
       "checked": false
     },
     {
@@ -118,8 +118,8 @@
     {
       "id": "chk-17",
       "city": "Munich",
-      "title": "ChristkindlTram (Dec 20 Final Day) & Stachus Eiszauber",
-      "desc": "Spot Munich's festive tram at Sendlinger Tor (ends Sun Dec 20) & pass the Stachus open-air ice rink.",
+      "title": "Optional ChristkindlTram or Stachus Eiszauber",
+      "desc": "Reserve the Dec 20 tram only if arrival permits, instead of another stop; otherwise enjoy the rink lights on your Old Town walk.",
       "checked": false
     },
     {
@@ -132,8 +132,8 @@
     {
       "id": "chk-19",
       "city": "Vienna",
-      "title": "Red Boot Mug & Rathaus Heart-Handle Mug",
-      "desc": "Spot the iconic red boot mugs (Stephansplatz/Belvedere) & heart-handle mugs (Rathausplatz).",
+      "title": "Choose a Vienna Souvenir Mug",
+      "desc": "Ask about current designs and deposits. MAGMAG advertises a glass red boot at selected huts; Belvedere uses its own K&K mug.",
       "checked": false
     },
     {

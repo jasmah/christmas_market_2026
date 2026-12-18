@@ -139,7 +139,7 @@ const CITY_CONFIG = {
     "gmapQuery": "Old+Town+Square+Christmas+Market+Prague",
     "walkingLoops": [
       {
-        "title": "Dec 23: hotel → Old Town Bridge Tower (target 3:45 PM; lamplighter unconfirmed)",
+        "title": "Optional Charles Bridge stroll: hotel → Old Town Bridge Tower (lamplighter moved to Jan 2027)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Old+Town+Bridge+Tower+Prague&travelmode=walking"
       },
       {
@@ -505,8 +505,8 @@ const POIS = [
       14.4213
     ],
     "dates": "Nov 28, 2026 – Jan 6, 2027",
-    "hours": "Operator standard 10 AM–10 PM; holiday exceptions to reconfirm",
-    "alert": "Tree show and Christmas Eve stage programme not confirmed. Reserve holiday meals.",
+    "hours": "Dec 23: 10 AM–10 PM | Dec 24: craft stalls 10 AM–2 PM (select food to 10 PM) | Dec 25: Noon–10 PM",
+    "alert": "Confirmed: Tree light show half-hourly 4:30–9:30 PM + Dec 24 Mayor's fish soup (11 AM–1 PM) & live Czech Christmas Mass (9–10 PM)!",
     "gmapSearch": "Old+Town+Square+Christmas+Market+Prague",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Old+Town+Square+Prague&travelmode=walking"
   },
@@ -521,8 +521,8 @@ const POIS = [
       14.4266
     ],
     "dates": "Nov 28, 2026 – Jan 6, 2027",
-    "hours": "Operator standard 10 AM–10 PM; holiday exceptions to reconfirm",
-    "alert": "Short walk from hotel. Check Christmas Eve service and buy essentials Dec 23.",
+    "hours": "Dec 23: 10 AM–10 PM | Dec 24: craft stalls 10 AM–2 PM (select food to 10 PM) | Dec 25: Noon–10 PM",
+    "alert": "Steps from hotel. Buy water/snacks Dec 23 before large Czech shops close at noon on Dec 24.",
     "gmapSearch": "Wenceslas+Square+Prague",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Wenceslas+Square+Prague&travelmode=walking"
   },
@@ -563,16 +563,16 @@ const POIS = [
   {
     "id": "prg-castle",
     "city": "prague",
-    "name": "Prague Castle — optional Christmas Stroll",
+    "name": "Prague Castle — Courtyards & Christmas Stroll",
     "type": "landmark",
-    "typeLabel": "Not a confirmed market",
+    "typeLabel": "Visit Dec 25 (Interiors Closed Dec 24)",
     "coords": [
       50.0911,
       14.4016
     ],
-    "dates": "Optional Dec 25; official Christmas Stroll closed Dec 24",
-    "hours": "Stroll lists 10 AM–6 PM around Dec 25; confirm interiors separately",
-    "alert": "Use Metro A to Malostranská and tram 22 uphill; no Castle market is promised.",
+    "dates": "Courtyards 6 AM–10 PM | Dec 24 interiors & Stroll CLOSED | Dec 25 interiors 9 AM–5 PM",
+    "hours": "Dec 25 Stroll 10 AM–6 PM; St. Vitus Cathedral Dec 24 (8 AM–noon), Dec 25 (1:00–3:30 PM)",
+    "alert": "Great Dec 25 morning visit before Old Town stalls open at noon! Take Metro A to Malostranská + Tram 22.",
     "gmapSearch": "St.+George's+Square+Prague+Castle",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=St.+George's+Square+Prague+Castle&travelmode=transit"
   },
@@ -581,14 +581,14 @@ const POIS = [
     "city": "prague",
     "name": "Charles Bridge & Kampa outdoor stroll",
     "type": "landmark",
-    "typeLabel": "Dusk walk: reconfirm",
+    "typeLabel": "Lamplighter Moved to Jan 2027",
     "coords": [
       50.0865,
       14.4138
     ],
-    "dates": "Dec 23 customary final Advent lamplighter walk; 2026 arrangements to confirm",
-    "hours": "Arrive Old Town Bridge Tower by 3:45 PM only if arrival permits",
-    "alert": "Allow 25–35 minutes from hotel. Lamplighter time and Kampa stalls are not guaranteed.",
+    "dates": "2026 Update: Costumed gas-lamplighter postponed to Jan 9–31, 2027",
+    "hours": "Open 24/7 scenic walk (no 3:45 PM Dec 23 arrival rush needed!)",
+    "alert": "Prague moved the costumed lamplighter out of Dec due to bridge overcrowding—stroll at leisure any day!",
     "gmapSearch": "Charles+Bridge+Prague",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Charles+Bridge+Prague&travelmode=walking"
   },
@@ -764,8 +764,8 @@ const CHECKLIST_ITEMS = [
   {
     "id": "chk-10",
     "city": "Prague",
-    "title": "Charles Bridge at Dusk",
-    "desc": "Dec 23 lamplighter is an optional bonus: reconfirm timing and skip if arrival is delayed."
+    "title": "Charles Bridge Dusk Gas-Lamp Stroll",
+    "desc": "Enjoy the glowing bridge lanterns at leisure (note: Prague moved the costumed lamplighter to Jan 9–31, 2027)."
   },
   {
     "id": "chk-11",
@@ -782,8 +782,8 @@ const CHECKLIST_ITEMS = [
   {
     "id": "chk-13",
     "city": "Prague",
-    "title": "Old Town Square Christmas Tree",
-    "desc": "Enjoy the decorations; add a light show only if the 2026 programme confirms it."
+    "title": "Old Town Tree Show (:30) & Dec 24 Mass",
+    "desc": "Half-hourly Cinderella tree light show (4:30–9:30 PM) + Dec 24 9:00 PM live Czech Christmas Mass."
   },
   {
     "id": "chk-14",
