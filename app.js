@@ -1,18 +1,18 @@
-// Christmas Markets 2026: published hours and conservative planning estimates.
-// Sources and booking caveats are in index.html; checked November 15, 2026.
+// Christmas Markets 2026: confirmed Fora Travel schedule + published market hours.
+// Privacy note: confirmation codes, PNRs, loyalty numbers and ticket PDFs remain private in the Fora portal.
 
 const CITY_CONFIG = {
   "all": {
-    "name": "All 4 Cities Overview",
+    "name": "All 5 Regions Overview",
     "center": [
-      49.15,
-      13.8
+      50.35,
+      8.6
     ],
-    "zoom": 6,
-    "gmapQuery": "Munich+Nuremberg+Prague+Vienna+Christmas+Markets"
+    "zoom": 5,
+    "gmapQuery": "Munich+Nuremberg+Prague+Vienna+Edinburgh+Christmas+Markets"
   },
   "munich": {
-    "name": "Munich (Dec 20 & Dec 22 + Dec 21 Eve)",
+    "name": "Munich (Sun Dec 20 – Wed Dec 23)",
     "center": [
       48.1385,
       11.568
@@ -21,15 +21,19 @@ const CITY_CONFIG = {
     "gmapQuery": "Marienplatz+Christkindlmarkt+Munich",
     "walkingLoops": [
       {
-        "title": "Dec 20: Ruby Rosi → Kripperlmarkt → Marienplatz (music 5:15 PM)",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=Marienplatz+Munich&travelmode=walking&waypoints=St+Peter+Munich"
+        "title": "Sun Dec 20 (~3:45 PM): Ruby Rosi → Stachus → Kripperlmarkt → Marienplatz (5:15 PM music)",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=Marienplatz+Munich&travelmode=walking&waypoints=Karlsplatz+Stachus+Munich%7CSt+Peter+Munich"
       },
       {
-        "title": "Dec 22 afternoon: Viktualienmarkt → Residenz (final close 8 PM) → Medieval Market",
+        "title": "Tue Dec 22 afternoon: Viktualienmarkt → Residenz (final close 8 PM) → Medieval Market",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Viktualienmarkt+Munich&destination=Wittelsbacherplatz+Munich&travelmode=walking&waypoints=Marienplatz+Munich%7CWeihnachtsdorf+Kaiserhof+Residenz+Munich"
       },
       {
-        "title": "Optional Monday Tollwood: allow 20–30 minutes to entrance",
+        "title": "Wed Dec 23 (by 10:20 AM): Ruby Rosi → Munich ZOB Hackerbrücke Platform 3 (11:00 AM RegioJet)",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=ZOB+Hackerbr%C3%BCcke+Munich&travelmode=walking"
+      },
+      {
+        "title": "Optional Tollwood Winterfestival: Ruby Rosi → Theresienwiese (20–30m walk)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=Tollwood+Winterfestival+Theresienwiese+Munich&travelmode=walking"
       }
     ],
@@ -65,7 +69,7 @@ const CITY_CONFIG = {
     ]
   },
   "nuremberg": {
-    "name": "Nuremberg Day Trip (Mon, Dec 21)",
+    "name": "Nuremberg Day Trip (Mon, Dec 21 • ICE 722 & ICE 683)",
     "center": [
       49.4515,
       11.0775
@@ -74,7 +78,7 @@ const CITY_CONFIG = {
     "gmapQuery": "Nuernberger+Christkindlesmarkt+Hauptmarkt+Nuremberg",
     "walkingLoops": [
       {
-        "title": "Dec 21 morning: Hbf → St Lorenz → Museumsbrücke → Hauptmarkt (noon clock)",
+        "title": "Dec 21 (10:57 AM arrival): Hbf → St. Lorenz → Museumsbrücke → Hauptmarkt (noon clock)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=N%C3%BCrnberg+Hauptbahnhof&destination=Hauptmarkt+N%C3%BCrnberg&travelmode=walking&waypoints=Lorenzkirche+N%C3%BCrnberg%7CMuseumsbr%C3%BCcke+N%C3%BCrnberg"
       },
       {
@@ -82,11 +86,11 @@ const CITY_CONFIG = {
         "url": "https://www.google.com/maps/dir/?api=1&origin=Hauptmarkt+N%C3%BCrnberg&destination=Fleischbr%C3%BCcke+N%C3%BCrnberg&travelmode=walking&waypoints=Rathausplatz+N%C3%BCrnberg%7CHans-Sachs-Platz+N%C3%BCrnberg"
       },
       {
-        "title": "Dec 21 return: Fleischbrücke → Handwerkerhof (shops until 6 PM) → Hbf",
+        "title": "Dec 21 return (for 9:29 PM ICE 683): Fleischbrücke → Handwerkerhof (shops to 6 PM) → Hbf",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Fleischbr%C3%BCcke+N%C3%BCrnberg&destination=N%C3%BCrnberg+Hauptbahnhof&travelmode=walking&waypoints=Handwerkerhof+N%C3%BCrnberg"
       },
       {
-        "title": "Munich → Nuremberg: check actual ICE booking in DB",
+        "title": "Booked ICE Rail: München Hbf 9:54 AM (ICE 722) ↔ Nürnberg Hbf 9:29 PM (ICE 683)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=M%C3%BCnchen+Hauptbahnhof&destination=N%C3%BCrnberg+Hauptbahnhof&travelmode=transit"
       }
     ],
@@ -130,35 +134,43 @@ const CITY_CONFIG = {
     ]
   },
   "prague": {
-    "name": "Prague (Wed, Dec 23 – Fri, Dec 25)",
+    "name": "Prague (Wed, Dec 23 – Sat, Dec 26)",
     "center": [
-      50.0845,
-      14.4185
+      50.0865,
+      14.424
     ],
-    "zoom": 14,
+    "zoom": 13,
     "gmapQuery": "Old+Town+Square+Christmas+Market+Prague",
     "walkingLoops": [
       {
-        "title": "Optional Charles Bridge stroll: hotel → Old Town Bridge Tower (lamplighter moved to Jan 2027)",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Old+Town+Bridge+Tower+Prague&travelmode=walking"
+        "title": "Wed Dec 23 (3:45 PM): ÚAN Florenc Bus Terminal → Almanac X Alcron (Metro B to Můstek)",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=%C3%9AAN+Florenc+Prague&destination=Almanac+X+Alcron+Prague&travelmode=transit"
       },
       {
-        "title": "Dec 23 bridge → Náměstí Míru: allow 35–45 minutes including Metro A",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Old+Town+Bridge+Tower+Prague&destination=N%C3%A1m%C4%9Bst%C3%AD+M%C3%ADru+Prague&travelmode=transit"
-      },
-      {
-        "title": "Hotel → Náměstí Míru: allow 15–20 minutes walking",
+        "title": "Wed Dec 23 eve: Almanac X Alcron → Náměstí Míru (15–20m walk; closes Dec 24)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=N%C3%A1m%C4%9Bst%C3%AD+M%C3%ADru+Prague&travelmode=walking"
       },
       {
-        "title": "Optional Dec 25: Castle → Malá Strana → Charles Bridge → Old Town",
+        "title": "Thu Dec 24 / Fri Dec 25: Hotel → Wenceslas Sq → Old Town Sq → Charles Bridge",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Charles+Bridge+Prague&travelmode=walking&waypoints=Wenceslas+Square+Prague%7COld+Town+Square+Prague"
+      },
+      {
+        "title": "Fri Dec 25 morning: Castle → Malá Strana → Charles Bridge → Old Town (opens Noon)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Prague+Castle&destination=Old+Town+Square+Prague&travelmode=walking&waypoints=Malostransk%C3%A9+n%C3%A1m%C4%9Bst%C3%AD+Prague%7CCharles+Bridge+Prague"
+      },
+      {
+        "title": "🚨 Sat Dec 26 (leave 9:30 AM): Hotel → Praha-Holešovice Station (10:35 AM RJ 251!)",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Praha-Hole%C5%A1ovice+n%C3%A1dra%C5%BE%C3%AD&travelmode=transit"
       }
     ],
     "routeCoords": [
       [
         50.0803,
         14.4263
+      ],
+      [
+        50.0875,
+        14.4213
       ],
       [
         50.0865,
@@ -175,7 +187,7 @@ const CITY_CONFIG = {
     ]
   },
   "vienna": {
-    "name": "Vienna (Sat, Dec 26 – Sun, Dec 27)",
+    "name": "Vienna (Sat, Dec 26 – Mon, Dec 28)",
     "center": [
       48.202,
       16.365
@@ -184,28 +196,28 @@ const CITY_CONFIG = {
     "gmapQuery": "Rathausplatz+Christkindlmarkt+Vienna",
     "walkingLoops": [
       {
-        "title": "Dec 26 FIRST: hotel → Maria-Theresien-Platz (plan before 4 PM; official hours conflict)",
+        "title": "Dec 26 FIRST (~3:30 PM after 3:08 PM RJ 251): Novotel → Maria-Theresien-Platz",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Novotel+Wien+Hauptbahnhof&destination=Maria-Theresien-Platz+Vienna&travelmode=transit"
       },
       {
-        "title": "Dec 26: Maria-Theresien-Platz → Hofburg → Stephansplatz (7 PM close)",
+        "title": "Dec 26 afternoon: Maria-Theresien-Platz → Hofburg → Graben → Stephansplatz (7 PM close)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Maria-Theresien-Platz+Vienna&destination=Stephansplatz+Vienna&travelmode=walking&waypoints=Hofburg+Vienna%7CGraben+Vienna"
       },
       {
-        "title": "Dec 26 evening: Stephansplatz → Rathausplatz (10 PM final close)",
+        "title": "Dec 26 evening: Stephansplatz → Rathausplatz Christkindlmarkt (10 PM final close)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Stephansplatz+Vienna&destination=Rathausplatz+Vienna&travelmode=walking"
       },
       {
-        "title": "Dec 27 leg 1: hotel → Upper Belvedere (allow 15–20 minutes)",
+        "title": "Sun Dec 27 morning: Novotel → Upper Belvedere Market (15m walk)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Novotel+Wien+Hauptbahnhof&destination=Upper+Belvedere+Vienna&travelmode=walking"
       },
       {
-        "title": "Dec 27 leg 2: Belvedere → Schönbrunn (allow 45–60 minutes)",
+        "title": "Sun Dec 27 afternoon: Belvedere → Schönbrunn Palace Market (closes 7 PM)",
         "url": "https://www.google.com/maps/dir/?api=1&origin=Upper+Belvedere+Vienna&destination=Sch%C3%B6nbrunn+Palace+Vienna&travelmode=transit"
       },
       {
-        "title": "Optional Dec 27 leg 3: Schönbrunn → Prater (allow 45–60 minutes)",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=Sch%C3%B6nbrunn+Palace+Vienna&destination=Riesenradplatz+Vienna&travelmode=transit"
+        "title": "Mon Dec 28 (~2:00 PM): Wien Hbf → Vienna Airport VIE (15m non-stop Railjet for 5:05 PM KL 1906)",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Novotel+Wien+Hauptbahnhof&destination=Flughafen+Wien&travelmode=transit"
       }
     ],
     "routeCoords": [
@@ -230,6 +242,51 @@ const CITY_CONFIG = {
         16.3573
       ]
     ]
+  },
+  "scotland": {
+    "name": "Glasgow & Edinburgh (Mon, Dec 28 – Thu, Dec 31)",
+    "center": [
+      55.908,
+      -3.72
+    ],
+    "zoom": 9,
+    "gmapQuery": "East+Princes+Street+Gardens+Christmas+Market+Edinburgh",
+    "walkingLoops": [
+      {
+        "title": "Glasgow Base: Holiday Inn Theatreland → Queen St Rail & Buchanan Bus Stn (5m walk)",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Holiday+Inn+Glasgow+City+Centre+Theatreland&destination=Glasgow+Queen+Street+Station&travelmode=walking"
+      },
+      {
+        "title": "Dec 29 / 30 Day Trip: Glasgow Queen Street → Edinburgh Waverley (~50m ScotRail)",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Glasgow+Queen+Street+Station&destination=Edinburgh+Waverley+Station&travelmode=transit"
+      },
+      {
+        "title": "Edinburgh Loop: Waverley → Princes St Christmas Market → Royal Mile → Castle",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Edinburgh+Waverley+Station&destination=Edinburgh+Castle&travelmode=walking&waypoints=East+Princes+Street+Gardens+Edinburgh%7CRoyal+Mile+Edinburgh"
+      },
+      {
+        "title": "Thu Dec 31 (~5:30 AM): Buchanan Bus Stn → Edinburgh Airport EDI (Citylink AIR 900 for 9:25 AM BA 1441)",
+        "url": "https://www.google.com/maps/dir/?api=1&origin=Buchanan+Bus+Station+Glasgow&destination=Edinburgh+Airport&travelmode=transit"
+      }
+    ],
+    "routeCoords": [
+      [
+        55.8647,
+        -4.2546
+      ],
+      [
+        55.8626,
+        -4.2512
+      ],
+      [
+        55.9524,
+        -3.1932
+      ],
+      [
+        55.9486,
+        -3.1999
+      ]
+    ]
   }
 };
 
@@ -239,16 +296,32 @@ const POIS = [
     "city": "munich",
     "name": "Ruby Rosi Hotel Munich by IHG",
     "type": "hotel",
-    "typeLabel": "Hotel Base",
+    "typeLabel": "Booked Hotel (3 Nights)",
     "coords": [
       48.1398,
       11.5588
     ],
-    "dates": "Check-in Sun Dec 20 – Check-out Wed Dec 23",
-    "hours": "Bayerstraße 21, 80335 München (Across from Hauptbahnhof)",
-    "alert": "Allow 10–15 minutes inside München Hbf; confirm platform access during construction.",
+    "dates": "Sun Dec 20 (3:00 PM) – Wed Dec 23 (11:00 AM)",
+    "hours": "Bayerstraße 21, 80335 München • 2 Cosy Rooms • Check-in 3:00 PM / Check-out 11:00 AM",
+    "alert": "Sun Dec 20 arrivals: 10:00 AM MUC (AC 836 from Calgary/Toronto, 3 adults) & 1:50 PM MUC (BA 948 from Glasgow/Heathrow, 1 adult). Take S8 (41m) or S1 (45m) to München Hbf!",
     "gmapSearch": "Ruby+Rosi+Hotel+Munich+Bayerstrasse+21",
     "dirFromHotel": "https://www.google.com/maps/search/?api=1&query=Ruby+Rosi+Hotel+Munich+Bayerstrasse+21"
+  },
+  {
+    "id": "muc-zob",
+    "city": "munich",
+    "name": "Munich ZOB Bus Terminal (Hackerbrücke — Platform 3)",
+    "type": "transit",
+    "typeLabel": "🚌 Wed Dec 23 • 11:00 AM",
+    "coords": [
+      48.1422,
+      11.5495
+    ],
+    "dates": "Wed, Dec 23 Departure to Prague",
+    "hours": "Booked RegioJet (Relax Bus): Departs Platform 3 at 11:00 AM → Prague Florenc 3:45 PM",
+    "alert": "Arrive by 10:20 AM (30–40m early). Physical valid passport required to board! Flat 15m walk west along Arnulfstraße or 1 S-Bahn stop from Hbf to Hackerbrücke.",
+    "gmapSearch": "ZOB+Hackerbruecke+Munich",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=ZOB+Hackerbr%C3%BCcke+Munich&travelmode=walking"
   },
   {
     "id": "muc-marienplatz",
@@ -262,7 +335,7 @@ const POIS = [
     ],
     "dates": "Nov 20 – Dec 24, 2026",
     "hours": "Mon–Sat 10:00 AM – 9:00 PM | Sun 10:00 AM – 8:00 PM | Dec 24 closes 2 PM",
-    "alert": "Published balcony music Sunday–Thursday from 5:15 PM; arrive by 5 PM.",
+    "alert": "Published balcony music Sunday–Thursday from 5:15 PM; all 4 family members reunite in time for 5:00 PM Sun Dec 20!",
     "gmapSearch": "Christkindlmarkt+Marienplatz+Munich",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=Marienplatz+Munich&travelmode=walking"
   },
@@ -310,8 +383,8 @@ const POIS = [
       11.5497
     ],
     "dates": "Nov 24 – Dec 23, 2026",
-    "hours": "Mon–Fri from 2 PM; Sat–Sun from 11 AM. Monday market/food closes 10:30 PM.",
-    "alert": "Optional after Nuremberg. Allow 20–30 minutes on foot to festival entrance.",
+    "hours": "Mon–Fri from 2 PM; Sat–Sun from 11 AM. Market/food closes 10:30 PM.",
+    "alert": "Note: Mon Dec 21 ICE 683 returns at 10:41 PM (after 10:30 PM stall close), so visit Tollwood on Tue Dec 22 if desired!",
     "gmapSearch": "Tollwood+Winterfestival+Theresienwiese+Munich",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=Theresienwiese+Munich&travelmode=walking"
   },
@@ -327,7 +400,7 @@ const POIS = [
     ],
     "dates": "Nov 20 – Dec 24, 2026",
     "hours": "Mon–Sat 10:00 AM – 9:00 PM | Sun 10:00 AM – 8:00 PM | Dec 24 closes 2 PM",
-    "alert": "Right next to St. Peter's Church (climb Alter Peter tower for best view!)",
+    "alert": "Right next to St. Peter's Church (Flammlachs stalls at Rindermarkt + Alter Peter tower view!)",
     "gmapSearch": "Rindermarkt+Munich",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=Rindermarkt+Munich&travelmode=walking"
   },
@@ -377,7 +450,7 @@ const POIS = [
     ],
     "dates": "Nov 13, 2026 – Jan 10, 2027",
     "hours": "Daily 10:30 AM – 10:00 PM",
-    "alert": "Right on your 5-min walk from Ruby Rosi Hotel toward Marienplatz! Huge open-air ice rink & 2-story Eiszauber-Alm lodge.",
+    "alert": "Right on your 10-min walk from Ruby Rosi Hotel toward Marienplatz! Open-air ice rink & 2-story Eiszauber-Alm lodge.",
     "gmapSearch": "Karlsplatz+Stachus+Munich",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=Karlsplatz+Stachus+Munich&travelmode=walking"
   },
@@ -400,32 +473,32 @@ const POIS = [
   {
     "id": "muc-dining",
     "city": "munich",
-    "name": "Augustiner Klosterwirt & Weisses Bräuhaus im Tal",
+    "name": "Munich Dining: Augustiner, Ratskeller & Weisses Bräuhaus",
     "type": "landmark",
-    "typeLabel": "📱 Reels Beer Halls",
+    "typeLabel": "🍺 Fora & Reels Dining",
     "coords": [
       48.1387,
       11.5732
     ],
-    "dates": "Check daily & holiday dining hours",
-    "hours": "Augustinerstraße 1 (by Frauenkirche) & Tal 7 (toward Isartor)",
-    "alert": "From @minywander (crispy pork knuckle at Augustiner Klosterwirt) & @postcardsfrom.hanna (Weisses Bräuhaus im Tal as local alternative to Hofbräuhaus)!",
+    "dates": "Fora & Saved Reels Bavarian Picks",
+    "hours": "Augustiner Klosterwirt, Ratskeller München, Augustiner am Platzl, Zum Alten Markt & Weisses Bräuhaus im Tal",
+    "alert": "Both your Fora advisor & @minywander recommend Augustiner Klosterwirt! Near Viktualienmarkt: Münchner Suppenküche & Zum Alten Markt.",
     "gmapSearch": "Augustiner+Klosterwirt+Munich",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Marienplatz+Munich&destination=Augustiner+Klosterwirt+Munich&travelmode=walking"
   },
   {
     "id": "nue-hbf",
     "city": "nuremberg",
-    "name": "Nürnberg Hauptbahnhof (Train Arrival)",
+    "name": "Nürnberg Hauptbahnhof (Booked ICE 722 & ICE 683)",
     "type": "transit",
-    "typeLabel": "ICE Rail Hub",
+    "typeLabel": "🚆 10:57 AM / 9:29 PM",
     "coords": [
       49.4456,
       11.0829
     ],
-    "dates": "Mon, Dec 21 Day Trip",
-    "hours": "Faster direct ICE about 1h 05m–1h 20m; check actual booking",
-    "alert": "Allow 20–30 minutes before departure; reserve seats for four.",
+    "dates": "Mon, Dec 21 Booked ICE Day Trip",
+    "hours": "Outbound ICE 722: 9:54 AM → 10:57 AM (Car 35, Seats 41, 42, 45, 46) | Return ICE 683: 9:29 PM → 10:41 PM (Car 7, Seats 103, 104, 107, 108)",
+    "alert": "Leave Ruby Rosi on foot by 9:15 AM! Arriving 10:57 AM lines up with walking Königstraße straight to the 12:00 Noon Frauenkirche clock.",
     "gmapSearch": "Nuernberg+Hauptbahnhof",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Muenchen+Hauptbahnhof&destination=Nuernberg+Hauptbahnhof&travelmode=transit"
   },
@@ -434,14 +507,14 @@ const POIS = [
     "city": "nuremberg",
     "name": "Handwerkerhof Nürnberg (Artisans' Yard)",
     "type": "market",
-    "typeLabel": "Shop on return around 5 PM",
+    "typeLabel": "Shops Open 11 AM–6 PM",
     "coords": [
       49.4472,
       11.0812
     ],
-    "dates": "Year-round courtyard; shops have holiday exceptions",
-    "hours": "Shops Mon–Sat 11 AM–6 PM; courtyard and taverns differ",
-    "alert": "The 10 AM–3:30 PM hours apply to tourist information, not artisan shops.",
+    "dates": "Right inside Königstor Gate across from Hbf",
+    "hours": "Artisan shops Mon–Sat 11 AM–6 PM; taverns open later",
+    "alert": "Since ICE 722 lands at 10:57 AM, shops are opening right as you walk in — or browse around 5:00 PM before their 6:00 PM close!",
     "gmapSearch": "Handwerkerhof+Nuernberg",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Nuernberg+Hauptbahnhof&destination=Handwerkerhof+Nuernberg&travelmode=walking"
   },
@@ -457,7 +530,7 @@ const POIS = [
     ],
     "dates": "Nov 27 – Dec 24, 2026",
     "hours": "Daily 10:00 AM – 9:00 PM | Dec 24 closes 2 PM",
-    "alert": "Watch Frauenkirche Männleinlaufen clock at 12:00 Noon sharp & spin Schöner Brunnen brass ring!",
+    "alert": "Watch Frauenkirche Männleinlaufen clock at 12:00 Noon sharp & spin Schöner Brunnen brass ring! Stalls close 9 PM (perfect for 9:29 PM ICE 683).",
     "gmapSearch": "Nuernberger+Christkindlesmarkt+Hauptmarkt",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Nuernberg+Hauptbahnhof&destination=Hauptmarkt+Nuernberg&travelmode=walking"
   },
@@ -473,7 +546,7 @@ const POIS = [
     ],
     "dates": "Nov 27 – Dec 23, 2026",
     "hours": "Daily 10:00 AM – 9:00 PM",
-    "alert": "Located on Rathausplatz right behind Schöner Brunnen (includes Glasgow Scottish booth!)",
+    "alert": "Located on Rathausplatz right behind Schöner Brunnen (includes Glasgow Scottish booth!). Optional uphill walk to Kaiserburg Castle.",
     "gmapSearch": "Rathausplatz+Nuernberg",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Hauptmarkt+Nuernberg&destination=Rathausplatz+Nuernberg&travelmode=walking"
   },
@@ -487,9 +560,9 @@ const POIS = [
       49.4536,
       11.0795
     ],
-    "dates": "Nov 27 – Dec 24, 2026",
-    "hours": "Usually 10 AM–9 PM; Dec 24 shortened hours—check operator",
-    "alert": "Hans-Sachs-Platz east of Hauptmarkt. Post coach has its own route and schedule.",
+    "dates": "Nov 27 – Dec 30, 2026 (closed Dec 25)",
+    "hours": "Daily 10 AM–9 PM through Dec 23",
+    "alert": "Nostalgic two-tier carousel & steam train east of Hauptmarkt. (Note: free Christkind carousel ride runs Tue–Fri only, not Mon Dec 21.)",
     "gmapSearch": "Hans-Sachs-Platz+Nuernberg",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Hauptmarkt+Nuernberg&destination=Hans-Sachs-Platz+Nuernberg&travelmode=walking"
   },
@@ -505,26 +578,74 @@ const POIS = [
     ],
     "dates": "Nov 27 – Dec 31, 2026",
     "hours": "Mon Dec 21: 11 AM–9 PM; other days/holidays differ",
-    "alert": "Zwischen den Fleischbänken, near Fleischbrücke. Optional on the return to Handwerkerhof and Hbf.",
+    "alert": "Zwischen den Fleischbänken, near Fleischbrücke. Great evening stop before walking back to Nürnberg Hbf by 9:05 PM!",
     "gmapSearch": "Fleischbruecke+Nuernberg",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Hauptmarkt+Nuernberg&destination=Fleischbruecke+Nuernberg&travelmode=walking",
     "sourceUrl": "https://www.nuernberger-feuerzangenbowle.de/"
   },
   {
+    "id": "nue-dining",
+    "city": "nuremberg",
+    "name": "Bratwursthäusle & Heilig-Geist-Spital (Fora Picks)",
+    "type": "landmark",
+    "typeLabel": "🍴 Franconian Dining",
+    "coords": [
+      49.4547,
+      11.0772
+    ],
+    "dates": "Mon, Dec 21 Sit-Down Lunch or Dinner",
+    "hours": "Steps from Hauptmarkt — reserve ahead for Dec 21 evening!",
+    "alert": "Fora advisor picks: Bratwursthäusle (beechwood-grilled sausages by Sebalduskirche), Zum Gulden Stern, Heilig-Geist-Spital (Schäufele over river) & Hausbrauerei Altstadthof (Rotbier below Kaiserburg).",
+    "gmapSearch": "Bratwursthaeusle+Nuernberg",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Hauptmarkt+Nuernberg&destination=Bratwursthaeusle+Nuernberg&travelmode=walking"
+  },
+  {
     "id": "prg-hotel",
     "city": "prague",
-    "name": "Almanac X Alcron Prague",
+    "name": "Almanac X Alcron Prague (+ Brasserie 1932)",
     "type": "hotel",
-    "typeLabel": "5★ Art Deco Base",
+    "typeLabel": "Booked 5★ Base (3 Nights)",
     "coords": [
       50.0803,
       14.4263
     ],
-    "dates": "Check-in Wed Dec 23 – Check-out Sat Dec 26",
-    "hours": "Štěpánská 40, 110 00 Nové Město (Steps from Wenceslas Square)",
-    "alert": "Allow 15–20 minutes to Old Town Square and 25–35 minutes to Old Town Bridge Tower.",
+    "dates": "Wed Dec 23 (3:00 PM) – Sat Dec 26 (12:00 Noon)",
+    "hours": "Štěpánská 623/40 • 59 m² Family Connecting Room • Breakfast + $100 F&B Credit + Sauna/Gym included!",
+    "alert": "CONFIRMED DINNER: Brasserie 1932 (inside hotel) reserved Thu Dec 24, 6:30 PM–9:00 PM for 4 guests — walk to Old Town Sq right after for 9:00 PM Ryba Christmas Mass!",
     "gmapSearch": "Almanac+X+Alcron+Prague",
     "dirFromHotel": "https://www.google.com/maps/search/?api=1&query=Almanac+X+Alcron+Prague"
+  },
+  {
+    "id": "prg-florenc",
+    "city": "prague",
+    "name": "Prague ÚAN Florenc Bus Station (Dec 23 Arrival)",
+    "type": "transit",
+    "typeLabel": "🚌 Arrives 3:45 PM",
+    "coords": [
+      50.0894,
+      14.4408
+    ],
+    "dates": "Wed, Dec 23 RegioJet Arrival from Munich",
+    "hours": "Arrives 3:45 PM from Munich ZOB Platform 3",
+    "alert": "Take Yellow Metro Line B (toward Zličín) 2 stops to Můstek + 10m walk (36 CZK app / 39 CZK paper stamped ONCE), or 10m Bolt/Uber XL (~200–300 CZK) to hotel.",
+    "gmapSearch": "UAN+Florenc+Prague",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=%C3%9AAN+Florenc+Prague&destination=Almanac+X+Alcron+Prague&travelmode=transit"
+  },
+  {
+    "id": "prg-holesovice",
+    "city": "prague",
+    "name": "Praha-Holešovice Station (Sat Dec 26 RJ 251 to Vienna!)",
+    "type": "transit",
+    "typeLabel": "🚨 NOT Main Station!",
+    "coords": [
+      50.1086,
+      14.4403
+    ],
+    "dates": "Sat, Dec 26 • Departs 10:35 AM",
+    "hours": "ÖBB Railjet RJ 251 (1st Class, Car 263, Seats 53, 54, 55, 56 — Quiet Zone table) → Wien Hbf 3:08 PM",
+    "alert": "CRITICAL: Departs Praha-Holešovice (Red Metro C 4 stops from Muzeum, leave hotel 9:30 AM), NOT Praha hl.n.! Must print ÖBB PDF on white A4 portrait paper + bring passports!",
+    "gmapSearch": "Praha-Holesovice+nadrazi",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Praha-Hole%C5%A1ovice+n%C3%A1dra%C5%BE%C3%AD&travelmode=transit"
   },
   {
     "id": "prg-oldtown",
@@ -538,7 +659,7 @@ const POIS = [
     ],
     "dates": "Nov 28, 2026 – Jan 6, 2027",
     "hours": "Dec 23: 10 AM–10 PM | Dec 24: craft stalls 10 AM–2 PM (select food to 10 PM) | Dec 25: Noon–10 PM",
-    "alert": "Confirmed: Tree light show half-hourly 4:30–9:30 PM + Dec 24 Mayor's fish soup (11 AM–1 PM) & live Czech Christmas Mass (9–10 PM)!",
+    "alert": "Confirmed: Tree light show half-hourly 4:30–9:30 PM + Dec 24 Mayor's fish soup (11 AM–1 PM) & live Czech Christmas Mass (9–10 PM right after Brasserie 1932 dinner)!",
     "gmapSearch": "Old+Town+Square+Christmas+Market+Prague",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Old+Town+Square+Prague&travelmode=walking"
   },
@@ -554,7 +675,7 @@ const POIS = [
     ],
     "dates": "Nov 28, 2026 – Jan 6, 2027",
     "hours": "Dec 23: 10 AM–10 PM | Dec 24: craft stalls 10 AM–2 PM (select food to 10 PM) | Dec 25: Noon–10 PM",
-    "alert": "Steps from hotel. Buy water/snacks Dec 23 before large Czech shops close at noon on Dec 24.",
+    "alert": "Right outside Almanac X Alcron! Buy water/snacks Dec 23 evening before large Czech shops close at noon on Dec 24.",
     "gmapSearch": "Wenceslas+Square+Prague",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Wenceslas+Square+Prague&travelmode=walking"
   },
@@ -570,7 +691,7 @@ const POIS = [
     ],
     "dates": "Nov 20 – Dec 24, 2026 (Closes Thu Dec 24!)",
     "hours": "Tourism lists 10 AM–8 PM; operator generic hours differ. Confirm holiday exceptions.",
-    "alert": "Dec 23 priority. Optional nearby Tylovo runs Nov 26–Dec 24, with separate hours; allow 5–10 minutes between squares.",
+    "alert": "Wed Dec 23 evening priority after 3:45 PM Florenc arrival & hotel check-in! 15–20m walk from hotel.",
     "sourceUrl": "https://www.vanocnitrhy.cz/prodejni-rad/",
     "gmapSearch": "Namesti+Miru+Prague",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Namesti+Miru+Prague&travelmode=walking"
@@ -587,7 +708,7 @@ const POIS = [
     ],
     "dates": "Nov 25 – Dec 24, 2026",
     "hours": "Operator publishes generic 10 AM–9 PM; confirm venue-specific and Dec 24 hours",
-    "alert": "Optional Dec 24 morning alternative near Palladium; not an extra arrival-day requirement. Food offerings vary.",
+    "alert": "Optional Dec 24 morning stop near Palladium & Municipal House before 2 PM Christmas Eve craft closures.",
     "sourceUrl": "https://www.vanocnitrhy.cz/prodejni-rad/",
     "gmapSearch": "Namesti+Republiky+Prague",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Namesti+Republiky+Prague&travelmode=walking"
@@ -627,16 +748,16 @@ const POIS = [
   {
     "id": "prg-porks",
     "city": "prague",
-    "name": "Pork's Vodičkova (Saved Reels Pick — 4m from Hotel!)",
+    "name": "Pork's Vodičkova & Kantýna (Reels + Fora Picks)",
     "type": "landmark",
-    "typeLabel": "📱 Reels Czech Dining",
+    "typeLabel": "📱 Czech Dining",
     "coords": [
       50.0809,
       14.4227
     ],
     "dates": "Confirm Dec 24–25 holiday hours & table booking",
-    "hours": "Vodičkova 12 (~350m / 4-min walk from Almanac X Alcron)",
-    "alert": "Closest restaurant from your @foodietravellersguide reel! Famous for crispy pork knuckle with crackling. Also see U Kroka (svíčková) & Hostinec na Výtoni (roast duck).",
+    "hours": "Pork's (Vodičkova 12, 4m walk) & Fora picks Kantýna, Restaurace Mincovna & Mlejnice",
+    "alert": "Pork's crispy knuckle is 350m from hotel! Fora also recommends Kantýna (butcher-counter steakhouse near Wenceslas Sq) & Restaurace Mincovna (Old Town Sq).",
     "gmapSearch": "Pork's+Vodickova+Prague",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Pork's+Vodickova+Prague&travelmode=walking"
   },
@@ -661,16 +782,32 @@ const POIS = [
     "city": "vienna",
     "name": "Novotel Wien Hauptbahnhof",
     "type": "hotel",
-    "typeLabel": "Hotel Base",
+    "typeLabel": "Booked Hotel (2 Nights)",
     "coords": [
       48.1846,
       16.3782
     ],
-    "dates": "Check-in Sat Dec 26 – Check-out Mon Dec 28",
-    "hours": "Canettistraße 6, 1100 Wien (Right outside Wien Hbf exit)",
-    "alert": "Allow 45–60 minutes for station exit, bag drop and U1 access. Rooms may not be ready.",
+    "dates": "Sat Dec 26 – Mon Dec 28, 2026 (2 Rooms)",
+    "hours": "Canettistraße 6, 1100 Wien (300m / 2–5 min walk from Wien Hbf Canettistraße exit)",
+    "alert": "RJ 251 lands 3:08 PM Sat Dec 26 (check updated ÖBB PDF for earlier arrival!). Mon Dec 28: direct 15m ÖBB Railjet from Wien Hbf to VIE Airport (~2:15 PM) for 5:05 PM KL 1906!",
     "gmapSearch": "Novotel+Wien+Hauptbahnhof",
     "dirFromHotel": "https://www.google.com/maps/search/?api=1&query=Novotel+Wien+Hauptbahnhof"
+  },
+  {
+    "id": "vie-mariatheresien",
+    "city": "vienna",
+    "name": "Weihnachtsdorf Maria-Theresien-Platz",
+    "type": "market",
+    "typeLabel": "FIRST Dec 26 (~3:45 PM)",
+    "coords": [
+      48.2045,
+      16.3607
+    ],
+    "dates": "Nov 20 – Dec 26, 2026 (FINAL DAY SAT DEC 26!)",
+    "hours": "Official Dec 26 listings conflict: 11 AM–4 PM versus 11 AM–7 PM",
+    "alert": "Visit FIRST right after 3:08 PM train bag drop (~3:40–4:00 PM); if conservative 4 PM cutoff applies, walk straight through Hofburg to Stephansplatz (7 PM)!",
+    "gmapSearch": "Maria-Theresien-Platz+Vienna",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Novotel+Wien+Hauptbahnhof&destination=Maria-Theresien-Platz+Vienna&travelmode=transit"
   },
   {
     "id": "vie-stephansplatz",
@@ -684,25 +821,9 @@ const POIS = [
     ],
     "dates": "Nov 6 – Dec 26, 2026 (FINAL DAY SAT DEC 26!)",
     "hours": "Sat Dec 26 Final Day: 11:00 AM – 7:00 PM (CLOSED Sun Dec 27!)",
-    "alert": "SECOND on Dec 26, after Maria-Theresien-Platz. Published final close 7 PM.",
+    "alert": "SECOND on Dec 26 (~4:45–6:00 PM), walking via Hofburg & Graben chandeliers. Mon Dec 28 morning (from 9 AM): nearby Leporello €1 Postcard Machine at Singerstraße 7!",
     "gmapSearch": "Stephansplatz+Vienna",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Maria-Theresien-Platz+Vienna&destination=Stephansplatz+Vienna&travelmode=walking"
-  },
-  {
-    "id": "vie-mariatheresien",
-    "city": "vienna",
-    "name": "Weihnachtsdorf Maria-Theresien-Platz",
-    "type": "market",
-    "typeLabel": "FIRST Dec 26: plan before 4 PM",
-    "coords": [
-      48.2045,
-      16.3607
-    ],
-    "dates": "Nov 20 – Dec 26, 2026 (FINAL DAY SAT DEC 26!)",
-    "hours": "Official Dec 26 listings conflict: 11 AM–4 PM versus 11 AM–7 PM",
-    "alert": "Visit FIRST around 2–3 PM; use 4 PM as conservative close and reconfirm.",
-    "gmapSearch": "Maria-Theresien-Platz+Vienna",
-    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Novotel+Wien+Hauptbahnhof&destination=Maria-Theresien-Platz+Vienna&travelmode=transit"
   },
   {
     "id": "vie-rathaus",
@@ -716,7 +837,7 @@ const POIS = [
     ],
     "dates": "Nov 13 – Dec 26, 2026 (FINAL DAY SAT DEC 26!)",
     "hours": "Sat Dec 26 Final Day: 10:00 AM – 10:00 PM (Stalls CLOSED Dec 27; Ice Dream stays open)",
-    "alert": "Final market evening Dec 26; prioritize if train is late. Allow 25–35 minutes from cathedral.",
+    "alert": "Final market evening Dec 26 (~6:30–9:30 PM)! Tree of Hearts, illuminated City Hall & Käsekrainer.",
     "gmapSearch": "Wiener+Christkindlmarkt+Rathausplatz+Vienna",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Stephansplatz+Vienna&destination=Rathausplatz+Vienna&travelmode=walking"
   },
@@ -732,7 +853,7 @@ const POIS = [
     ],
     "dates": "Nov 20 – Dec 31, 2026",
     "hours": "Published Sunday Dec 27 market: 10 AM–9 PM",
-    "alert": "Dec 27 morning; allow 15–20 minutes from hotel. Gallery needs a separate timed ticket.",
+    "alert": "Dec 27 morning (or Mon Dec 28 morning garden stroll before 5:05 PM flight!); 10–15m walk from Novotel. Gallery needs timed ticket.",
     "gmapSearch": "Upper+Belvedere+Vienna",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Novotel+Wien+Hauptbahnhof&destination=Upper+Belvedere+Vienna&travelmode=walking"
   },
@@ -748,7 +869,7 @@ const POIS = [
     ],
     "dates": "Nov 6, 2026 – Jan 6, 2027",
     "hours": "Dec 25 – Jan 6: Daily 10:00 AM – 7:00 PM",
-    "alert": "Dec 27 afternoon. Park closes 5:30 PM; Gloriette rooftop terrace is closed in winter.",
+    "alert": "Dec 27 afternoon (U1 to Karlsplatz + U4 to Schönbrunn, ~25–30m). Park closes 5:30 PM; Gloriette rooftop terrace closed in winter.",
     "gmapSearch": "Schoenbrunn+Palace+Vienna",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Upper+Belvedere+Vienna&destination=Schoenbrunn+Palace+Vienna&travelmode=transit"
   },
@@ -783,6 +904,72 @@ const POIS = [
     "alert": "From @tobi.eulerrolle & @traveledit.official reels: Karlsplatz market closed Dec 23, but Wien Museum's free permanent gallery & Karlskirche terrace view ARE open Dec 26–27!",
     "gmapSearch": "Wien+Museum+Karlsplatz",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Novotel+Wien+Hauptbahnhof&destination=Wien+Museum+Karlsplatz+Vienna&travelmode=transit"
+  },
+  {
+    "id": "sco-hotel",
+    "city": "scotland",
+    "name": "Holiday Inn Glasgow City Centre Theatreland by IHG",
+    "type": "hotel",
+    "typeLabel": "Booked Scotland Base",
+    "coords": [
+      55.8647,
+      -4.2546
+    ],
+    "dates": "Mon Dec 28 (3:00 PM) – Thu Dec 31 (11:00 AM) • 3 Nights",
+    "hours": "161 West Nile Street, Glasgow, G1 2RL • Mon Dec 28 KL 945 lands GLA 10:10 PM GMT",
+    "alert": "3-min walk from Buchanan Bus Station (GLA Express 500 arrival & 24/7 EDI Airport Citylink AIR 900) and 5-min walk to Glasgow Queen Street Rail!",
+    "gmapSearch": "Holiday+Inn+Glasgow+City+Centre+Theatreland+161+West+Nile+Street",
+    "dirFromHotel": "https://www.google.com/maps/search/?api=1&query=Holiday+Inn+Glasgow+City+Centre+Theatreland+161+West+Nile+Street"
+  },
+  {
+    "id": "sco-queenst",
+    "city": "scotland",
+    "name": "Glasgow Queen Street Rail & Buchanan Bus Station",
+    "type": "transit",
+    "typeLabel": "🚆 Edinburgh & EDI Hub",
+    "coords": [
+      55.8626,
+      -4.2512
+    ],
+    "dates": "Dec 28–31 Rail & Airport Express",
+    "hours": "ScotRail to Edinburgh Waverley ~50m | Citylink AIR 900 to Edinburgh Airport 24/7 (~55m)",
+    "alert": "Thu Dec 31 9:25 AM BA 1441 flight from Edinburgh (EDI): catch ~5:30–5:45 AM Citylink AIR 900 from Buchanan Bus Stn straight to EDI terminal!",
+    "gmapSearch": "Glasgow+Queen+Street+Station",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Holiday+Inn+Glasgow+City+Centre+Theatreland&destination=Glasgow+Queen+Street+Station&travelmode=walking"
+  },
+  {
+    "id": "sco-edimarket",
+    "city": "scotland",
+    "name": "Edinburgh Christmas Market (East Princes Street Gardens)",
+    "type": "market",
+    "typeLabel": "✅ Open to Jan 3, 2027",
+    "coords": [
+      55.9524,
+      -3.1932
+    ],
+    "dates": "Open through Jan 3, 2027 (Visit Tue Dec 29 or Wed Dec 30)",
+    "hours": "Steps from Edinburgh Waverley Station",
+    "alert": "Festive stalls, Big Wheel & Castle views! Because you fly home Thu Dec 31 at 9:25 AM from EDI, focus on Dec 29–30 (skip midnight Dec 31 Hogmanay).",
+    "sourceUrl": "https://edinburgh.org/festivals/edinburghs-christmas/",
+    "gmapSearch": "East+Princes+Street+Gardens+Edinburgh",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Edinburgh+Waverley+Station&destination=East+Princes+Street+Gardens+Edinburgh&travelmode=walking"
+  },
+  {
+    "id": "sco-edicastle",
+    "city": "scotland",
+    "name": "Edinburgh Castle, Royal Mile & National Museum",
+    "type": "landmark",
+    "typeLabel": "🏰 Old Town Sights",
+    "coords": [
+      55.9486,
+      -3.1999
+    ],
+    "dates": "Tue Dec 29 – Wed Dec 30 Leisure Days",
+    "hours": "National Museum of Scotland (Chambers St) free entry 10:00 AM – 5:00 PM",
+    "alert": "Stroll Royal Mile & Victoria Street; use National Museum of Scotland (Edinburgh) or Kelvingrove Museum (Glasgow, open Dec 28–30) as warm indoor breaks!",
+    "sourceUrl": "https://www.nms.ac.uk/national-museum-of-scotland",
+    "gmapSearch": "Edinburgh+Castle",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Edinburgh+Waverley+Station&destination=Edinburgh+Castle&travelmode=walking"
   }
 ];
 
@@ -931,9 +1118,11 @@ document.addEventListener("DOMContentLoaded", () => {
   initCountdown();
   initMap();
   renderCitySidebar("all");
+  initMobileMapPanelToggle();
   initDayFilters();
   initPfandCalculator();
   initChecklist();
+  initMobileNavAndScrollSpy();
 });
 
 // 1. Countdown Timer to Dec 20, 2026
@@ -1005,11 +1194,16 @@ function initMap() {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".city-tab-btn").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
+      if (btn.scrollIntoView) {
+        btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
       const city = btn.getAttribute("data-city");
       currentCity = city;
       renderCitySidebar(city);
       updateMapMarkers(city);
-      updateGoogleMapEmbed(CITY_CONFIG[city].gmapQuery);
+      if (CITY_CONFIG[city]) {
+        updateGoogleMapEmbed(CITY_CONFIG[city].gmapQuery);
+      }
     });
   });
 
@@ -1022,6 +1216,31 @@ function initMap() {
       switchMapMode(mode);
     });
   });
+}
+
+function initMobileMapPanelToggle() {
+  const buttons = document.querySelectorAll(".mobile-map-view-btn");
+  const hub = document.getElementById("map-hub-layout");
+  if (!buttons.length || !hub) return;
+
+  buttons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const view = btn.getAttribute("data-map-view");
+      setMobileMapView(view);
+    });
+  });
+}
+
+function setMobileMapView(view) {
+  const hub = document.getElementById("map-hub-layout");
+  if (!hub) return;
+  hub.setAttribute("data-mobile-view", view);
+  document.querySelectorAll(".mobile-map-view-btn").forEach((btn) => {
+    btn.classList.toggle("active", btn.getAttribute("data-map-view") === view);
+  });
+  if (view === "canvas" && map) {
+    setTimeout(() => map.invalidateSize(), 120);
+  }
 }
 
 function switchMapMode(mode) {
@@ -1091,15 +1310,15 @@ function updateMapMarkers(city) {
 
     const marker = L.marker(poi.coords, { icon: customIcon });
     marker.bindPopup(`
-      <div style="min-width:210px;font-family:'Inter',sans-serif;">
+      <div style="min-width:210px;max-width:260px;font-family:'Inter',sans-serif;">
         <div style="font-size:11px;font-weight:700;color:${color};text-transform:uppercase;margin-bottom:2px;">${poi.typeLabel}</div>
         <div style="font-size:14px;font-weight:700;margin-bottom:4px;color:#102820;">${poi.name}</div>
-        <div style="font-size:12px;color:#57534e;margin-bottom:4px;"><strong>Hours:</strong> ${poi.hours}</div>
+        <div style="font-size:12px;color:#57534e;margin-bottom:4px;"><strong>Details:</strong> ${poi.hours}</div>
         <div style="font-size:12px;color:#9b2226;font-weight:600;margin-bottom:8px;">${poi.alert}</div>
         ${poi.sourceUrl ? `<p><a href="${poi.sourceUrl}" target="_blank" rel="noopener">Official venue hours ↗</a></p>` : ""}
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
-          <a href="${poi.dirFromHotel}" target="_blank" rel="noopener" style="background:#9b2226;color:#fff;padding:4px 8px;border-radius:4px;text-decoration:none;font-size:11px;font-weight:600;">🚶 Directions</a>
-          <a href="https://www.google.com/maps/search/?api=1&query=${poi.gmapSearch}" target="_blank" rel="noopener" style="background:#1b4332;color:#fff;padding:4px 8px;border-radius:4px;text-decoration:none;font-size:11px;font-weight:600;">📍 Open in Google Maps</a>
+          <a href="${poi.dirFromHotel}" target="_blank" rel="noopener" style="background:#9b2226;color:#fff;padding:5px 9px;border-radius:5px;text-decoration:none;font-size:11px;font-weight:600;">🚶 Directions</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=${poi.gmapSearch}" target="_blank" rel="noopener" style="background:#1b4332;color:#fff;padding:5px 9px;border-radius:5px;text-decoration:none;font-size:11px;font-weight:600;">📍 Google Maps</a>
         </div>
       </div>
     `);
@@ -1131,6 +1350,9 @@ function renderCitySidebar(city) {
   if (!listEl || !routesEl) return;
 
   const filtered = city === "all" ? POIS : POIS.filter((p) => p.city === city);
+  const countEl = document.getElementById("mobile-poi-count");
+  if (countEl) countEl.textContent = filtered.length;
+
   listEl.innerHTML = filtered
     .map((poi) => {
       const tagClass =
@@ -1166,7 +1388,8 @@ function renderCitySidebar(city) {
           ...CITY_CONFIG.munich.walkingLoops.slice(0, 1),
           ...CITY_CONFIG.nuremberg.walkingLoops.slice(0, 1),
           ...CITY_CONFIG.prague.walkingLoops.slice(0, 1),
-          ...CITY_CONFIG.vienna.walkingLoops.slice(0, 2)
+          ...CITY_CONFIG.vienna.walkingLoops.slice(0, 1),
+          ...CITY_CONFIG.scotland.walkingLoops.slice(0, 1)
         ]
       : CITY_CONFIG[city].walkingLoops;
 
@@ -1186,54 +1409,135 @@ window.focusPoi = function (poiId) {
   const poi = POIS.find((p) => p.id === poiId);
   if (!poi) return;
 
-  updateGoogleMapEmbed(poi.gmapSearch);
-
-  if (currentMapMode === "leaflet" && map) {
-    map.setView(poi.coords, 16);
-    markersLayer.eachLayer((layer) => {
-      const latLng = layer.getLatLng();
-      if (
-        Math.abs(latLng.lat - poi.coords[0]) < 0.0001 &&
-        Math.abs(latLng.lng - poi.coords[1]) < 0.0001
-      ) {
-        layer.openPopup();
-      }
-    });
+  // Ensure the target POI's city markers are rendered on the map
+  if (currentCity !== "all" && currentCity !== poi.city) {
+    const cityBtn = document.querySelector(`.city-tab-btn[data-city="${poi.city}"]`);
+    if (cityBtn) cityBtn.click();
   }
 
-  const mapSection = document.getElementById("maps-section");
-  if (mapSection) {
-    mapSection.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  // On mobile, ensure the map canvas tab is visible rather than hidden behind the pin list
+  setMobileMapView("canvas");
+  updateGoogleMapEmbed(poi.gmapSearch);
+
+  document.querySelectorAll(".poi-item").forEach((el) => {
+    el.classList.toggle("active", el.getAttribute("data-id") === poiId);
+  });
+
+  if (currentMapMode === "leaflet" && map) {
+    setTimeout(() => {
+      map.invalidateSize();
+      map.setView(poi.coords, 16);
+      markersLayer.eachLayer((layer) => {
+        const latLng = layer.getLatLng();
+        if (
+          Math.abs(latLng.lat - poi.coords[0]) < 0.0001 &&
+          Math.abs(latLng.lng - poi.coords[1]) < 0.0001
+        ) {
+          layer.openPopup();
+        }
+      });
+    }, 80);
+  }
+
+  const targetEl =
+    window.innerWidth && window.innerWidth <= 980
+      ? document.getElementById("map-canvas-anchor") || document.getElementById("maps-section")
+      : document.getElementById("maps-section");
+  if (targetEl) {
+    targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 };
 
 window.selectCityOnMap = function (cityKey) {
+  setMobileMapView("canvas");
   const btn = document.querySelector(`.city-tab-btn[data-city="${cityKey}"]`);
   if (btn) btn.click();
-  const mapSection = document.getElementById("maps-section");
-  if (mapSection) {
-    mapSection.scrollIntoView({ behavior: "smooth" });
+  const targetEl =
+    window.innerWidth && window.innerWidth <= 980
+      ? document.getElementById("map-canvas-anchor") || document.getElementById("maps-section")
+      : document.getElementById("maps-section");
+  if (targetEl) {
+    targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 };
 
-// 3. Day-by-Day Itinerary Filter
+// 3. Day-by-Day Itinerary Filter + Today Helper + Mobile Day Card Collapse
 function initDayFilters() {
   const buttons = document.querySelectorAll(".day-btn");
   const cards = document.querySelectorAll(".day-card");
+
+  const applyFilter = (filter, shouldScrollBtn = true) => {
+    buttons.forEach((b) => {
+      const active = b.getAttribute("data-day") === filter;
+      b.classList.toggle("active", active);
+      if (active && shouldScrollBtn && b.scrollIntoView) {
+        b.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    });
+    cards.forEach((card) => {
+      if (filter === "all" || card.getAttribute("data-day") === filter) {
+        card.style.display = "block";
+        if (filter !== "all") {
+          card.classList.remove("is-collapsed");
+        }
+      } else {
+        card.style.display = "none";
+      }
+    });
+  };
+
   buttons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      buttons.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      const filter = btn.getAttribute("data-day");
-      cards.forEach((card) => {
-        if (filter === "all" || card.getAttribute("data-day") === filter) {
-          card.style.display = "block";
-        } else {
-          card.style.display = "none";
-        }
-      });
+      applyFilter(btn.getAttribute("data-day"), true);
     });
   });
+
+  // Allow collapsing/expanding individual day cards when browsing "All Days"
+  cards.forEach((card) => {
+    const header = card.querySelector(".day-card-header");
+    if (!header) return;
+    header.addEventListener("click", (e) => {
+      if (e.target.closest("a")) return;
+      card.classList.toggle("is-collapsed");
+    });
+  });
+
+  // Smart "Today / Next Trip Day" detector (Dec 20–31, 2026)
+  const now = new Date();
+  const year = now.getFullYear();
+  const month = now.getMonth() + 1;
+  const day = now.getDate();
+  let targetDayKey = "dec20";
+  let isLiveTripDay = false;
+
+  if (year === 2026 && month === 12 && day >= 20 && day <= 31) {
+    isLiveTripDay = true;
+    targetDayKey = day >= 28 ? "dec28" : `dec${day}`;
+    const todayBtn = document.querySelector(`.day-btn[data-day="${targetDayKey}"]`);
+    if (todayBtn && !todayBtn.textContent.includes("Today")) {
+      todayBtn.innerHTML += ' <span class="today-pill">Today</span>';
+    }
+  }
+
+  const jumpBtn = document.getElementById("jump-today-btn");
+  if (jumpBtn) {
+    jumpBtn.textContent = isLiveTripDay ? "📍 Show Today's Plan" : "📍 Jump to Day 1 (Dec 20)";
+    jumpBtn.addEventListener("click", () => {
+      applyFilter(targetDayKey, true);
+      const section = document.getElementById("itinerary-section");
+      if (section) section.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+
+  const expandAllBtn = document.getElementById("toggle-all-days-btn");
+  if (expandAllBtn) {
+    expandAllBtn.addEventListener("click", () => {
+      applyFilter("all", false);
+      const anyOpen = Array.from(cards).some((c) => !c.classList.contains("is-collapsed"));
+      cards.forEach((c) => c.classList.toggle("is-collapsed", anyOpen));
+      expandAllBtn.textContent = anyOpen ? "➕ Expand All Days" : "➖ Compact Day Headers";
+    });
+  }
 }
 
 // 4. Interactive Pfand (Mug Deposit) & Cash Calculator for 4 Adults
@@ -1522,4 +1826,84 @@ function initChecklist() {
 
   render();
   loadFromRepoJson(false);
+}
+
+// 6. Responsive Mobile Navigation Drawer, Bottom Tab Scroll-Spy & Back-to-Top
+function initMobileNavAndScrollSpy() {
+  const menuBtn = document.getElementById("mobile-menu-toggle");
+  const navLinks = document.getElementById("primary-nav-links");
+
+  if (menuBtn && navLinks) {
+    const closeMenu = () => {
+      navLinks.classList.remove("is-open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    };
+
+    menuBtn.addEventListener("click", () => {
+      const willOpen = !navLinks.classList.contains("is-open");
+      navLinks.classList.toggle("is-open", willOpen);
+      menuBtn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+    });
+
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeMenu();
+    });
+  }
+
+  // Active section scroll-spy across desktop top navbar & mobile bottom tab bar
+  const sectionIds = [
+    "alerts-section",
+    "maps-section",
+    "itinerary-section",
+    "cities-section",
+    "cash-section",
+    "checklist-section",
+    "tips-section",
+    "trip-logistics"
+  ];
+  const allNavAnchors = document.querySelectorAll('.nav-links a[href^="#"], .mobile-bottom-nav a[href^="#"]');
+
+  if (typeof IntersectionObserver !== "undefined" && allNavAnchors.length) {
+    const setActiveHash = (id) => {
+      const targetHref = `#${id}`;
+      allNavAnchors.forEach((a) => {
+        a.classList.toggle("active", a.getAttribute("href") === targetHref);
+      });
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveHash(entry.target.id);
+          }
+        });
+      },
+      { rootMargin: "-22% 0px -65% 0px", threshold: 0 }
+    );
+
+    sectionIds.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) observer.observe(el);
+    });
+  }
+
+  // Floating Back-to-Top button
+  const topBtn = document.getElementById("back-to-top");
+  if (topBtn && typeof window.addEventListener === "function") {
+    window.addEventListener(
+      "scroll",
+      () => {
+        topBtn.classList.toggle("visible", window.scrollY > 550);
+      },
+      { passive: true }
+    );
+    topBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
 }
