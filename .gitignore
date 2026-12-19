@@ -1,0 +1,3 @@
+# Local unencrypted source files (never commit to public GitHub repo)
+private_src/
+.DS_Store

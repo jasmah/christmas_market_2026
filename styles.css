@@ -1765,7 +1765,8 @@ a, button, input, summary {
   .mobile-map-switcher,
   .hero-actions,
   .mobile-bottom-nav,
-  .back-to-top {
+  .back-to-top,
+  .btn-signout {
     display: none !important;
   }
   body {
@@ -1776,5 +1777,203 @@ a, button, input, summary {
   }
   .section {
     padding: 1.5rem 0;
+  }
+}
+
+/* =========================================================
+   ENCRYPTED FAMILY LOGIN SCREEN & LOCK BUTTON
+   ========================================================= */
+body.auth-locked {
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-bottom: 0 !important;
+  background:
+    radial-gradient(circle at 18% 20%, rgba(155, 34, 38, 0.45), transparent 48%),
+    radial-gradient(circle at 82% 80%, rgba(202, 138, 4, 0.3), transparent 48%),
+    linear-gradient(155deg, #0d211a 0%, #16382b 55%, #231815 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.auth-gate {
+  width: 100%;
+  max-width: 430px;
+  margin: 0 auto;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.75rem 1.75rem;
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.4);
+  border: 2px solid rgba(234, 179, 8, 0.55);
+  text-align: center;
+}
+
+.auth-crest {
+  font-size: 2.6rem;
+  line-height: 1;
+  margin-bottom: 0.65rem;
+}
+
+.auth-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: var(--crimson-light);
+  color: var(--crimson-dark);
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  margin-bottom: 0.65rem;
+}
+
+.auth-card h1 {
+  font-size: 1.85rem;
+  color: var(--forest-dark);
+  margin-bottom: 0.45rem;
+}
+
+.auth-card h1 span {
+  color: var(--crimson-main);
+}
+
+.auth-subtitle {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 1.4rem;
+}
+
+.auth-form {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.auth-field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--forest-dark);
+  margin-bottom: 0.35rem;
+}
+
+.auth-field input[type="text"],
+.auth-field input[type="password"] {
+  width: 100%;
+  padding: 0.72rem 0.85rem;
+  border: 1.5px solid var(--border-warm);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text-main);
+  background: var(--bg-cream);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.auth-field input:focus {
+  outline: none;
+  border-color: var(--forest-main);
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(27, 67, 50, 0.14);
+}
+
+.auth-password-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-password-wrap input {
+  padding-right: 2.9rem;
+}
+
+.auth-eye-btn {
+  position: absolute;
+  right: 0.4rem;
+  background: transparent;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  padding: 0.35rem 0.45rem;
+  border-radius: 6px;
+}
+
+.auth-remember {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.auth-remember input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--forest-main);
+  cursor: pointer;
+}
+
+.auth-error {
+  display: none;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+  font-size: 0.84rem;
+  font-weight: 600;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+}
+
+.auth-submit-btn {
+  width: 100%;
+  min-height: 46px;
+  font-size: 0.95rem;
+  margin-top: 0.15rem;
+}
+
+.auth-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.auth-footnote {
+  margin-top: 1.25rem;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+.btn-signout {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fde047;
+  border: 1px solid rgba(253, 224, 71, 0.35);
+  border-radius: 999px;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+}
+
+.btn-signout:hover {
+  background: rgba(155, 34, 38, 0.65);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+
+.btn-signout-mobile {
+  padding: 0.38rem 0.6rem;
+  min-height: 38px;
+}
+
+@media (max-width: 980px) {
+  .nav-signout-item {
+    display: none;
   }
 }
