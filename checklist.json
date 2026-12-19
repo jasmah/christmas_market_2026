@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:55:00.000Z",
+  "updatedAt": "2026-12-19T05:10:00.000Z",
   "repo": "jasmah/christmas_market_2026",
   "branch": "main",
   "items": [
@@ -141,6 +141,20 @@
       "city": "Vienna",
       "title": "Selchfleischknödel, Bosna, Schaumrollen & Vanillekipferl",
       "desc": "Smoked-meat potato dumplings, spicy Bosna sausage roll, meringue pastry horns & vanilla crescents.",
+      "checked": false
+    },
+    {
+      "id": "chk-21",
+      "city": "Munich",
+      "title": "📱 Reels Pick: Alter Hof Winterhof or Bavarian Tavern",
+      "desc": "Sip winemaker Glühwein at Alter Hof (open to 10 PM) or dine at Augustiner Klosterwirt / Weisses Bräuhaus im Tal.",
+      "checked": false
+    },
+    {
+      "id": "chk-22",
+      "city": "Prague",
+      "title": "📱 Reels Pick: Pork's Vodičkova, Café Louvre or U Kroka",
+      "desc": "Crispy pork knuckle 4 mins from hotel, 1902 Café Louvre hot chocolate, or U Kroka svíčková (+ Wien Museum free terrace in Vienna!).",
       "checked": false
     }
   ]

@@ -382,6 +382,38 @@ const POIS = [
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Ruby+Rosi+Hotel+Munich&destination=Karlsplatz+Stachus+Munich&travelmode=walking"
   },
   {
+    "id": "muc-alterhof",
+    "city": "munich",
+    "name": "Alter Hof — Winterhof (Saved Reels Pick)",
+    "type": "market",
+    "typeLabel": "📱 Reels: Open to 10 PM",
+    "coords": [
+      48.1382,
+      11.5779
+    ],
+    "dates": "From Nov 16, 2026",
+    "hours": "Daily 1:00 PM – 10:00 PM",
+    "alert": "From @lmauthentictravel & @munchner.gesindel reels: Hidden imperial courtyard between Marienplatz & Residenz with winemaker Glühwein & curling!",
+    "gmapSearch": "Alter+Hof+3+Muenchen",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Marienplatz+Munich&destination=Alter+Hof+3+Munich&travelmode=walking"
+  },
+  {
+    "id": "muc-dining",
+    "city": "munich",
+    "name": "Augustiner Klosterwirt & Weisses Bräuhaus im Tal",
+    "type": "landmark",
+    "typeLabel": "📱 Reels Beer Halls",
+    "coords": [
+      48.1387,
+      11.5732
+    ],
+    "dates": "Check daily & holiday dining hours",
+    "hours": "Augustinerstraße 1 (by Frauenkirche) & Tal 7 (toward Isartor)",
+    "alert": "From @minywander (crispy pork knuckle at Augustiner Klosterwirt) & @postcardsfrom.hanna (Weisses Bräuhaus im Tal as local alternative to Hofbräuhaus)!",
+    "gmapSearch": "Augustiner+Klosterwirt+Munich",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Marienplatz+Munich&destination=Augustiner+Klosterwirt+Munich&travelmode=walking"
+  },
+  {
     "id": "nue-hbf",
     "city": "nuremberg",
     "name": "Nürnberg Hauptbahnhof (Train Arrival)",
@@ -593,6 +625,38 @@ const POIS = [
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Charles+Bridge+Prague&travelmode=walking"
   },
   {
+    "id": "prg-porks",
+    "city": "prague",
+    "name": "Pork's Vodičkova (Saved Reels Pick — 4m from Hotel!)",
+    "type": "landmark",
+    "typeLabel": "📱 Reels Czech Dining",
+    "coords": [
+      50.0809,
+      14.4227
+    ],
+    "dates": "Confirm Dec 24–25 holiday hours & table booking",
+    "hours": "Vodičkova 12 (~350m / 4-min walk from Almanac X Alcron)",
+    "alert": "Closest restaurant from your @foodietravellersguide reel! Famous for crispy pork knuckle with crackling. Also see U Kroka (svíčková) & Hostinec na Výtoni (roast duck).",
+    "gmapSearch": "Pork's+Vodickova+Prague",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Pork's+Vodickova+Prague&travelmode=walking"
+  },
+  {
+    "id": "prg-cafes",
+    "city": "prague",
+    "name": "Café Louvre & U Fleků Brewery (Saved Reels Picks)",
+    "type": "landmark",
+    "typeLabel": "📱 Reels Café & Brewery",
+    "coords": [
+      50.0819,
+      14.4187
+    ],
+    "dates": "Confirm Dec 24–25 holiday hours",
+    "hours": "Café Louvre (Národní 22, 10m walk) & U Fleků (Křemencova 11, 11m walk)",
+    "alert": "From @chasing.chyna, @cyrin.trad & @t8s.travels: 1902 Café Louvre (hot chocolate & pancakes) and 1499 U Fleků (dark lager & live musicians)!",
+    "gmapSearch": "Cafe+Louvre+Prague",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Almanac+X+Alcron+Prague&destination=Cafe+Louvre+Prague&travelmode=walking"
+  },
+  {
     "id": "vie-hotel",
     "city": "vienna",
     "name": "Novotel Wien Hauptbahnhof",
@@ -703,6 +767,22 @@ const POIS = [
     "alert": "Optional Dec 27 evening. Allow 45–60 minutes from Schönbrunn; skip if tired.",
     "gmapSearch": "Riesenradplatz+Prater+Vienna",
     "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Schoenbrunn+Palace+Vienna&destination=Riesenradplatz+Vienna&travelmode=transit"
+  },
+  {
+    "id": "vie-wienmuseum",
+    "city": "vienna",
+    "name": "Wien Museum Free Terrace (Saved Reels Pick)",
+    "type": "landmark",
+    "typeLabel": "📱 Reels Free Viewpoint",
+    "coords": [
+      48.1989,
+      16.3719
+    ],
+    "dates": "Open Sat Dec 26 (Stefanitag) & Sun Dec 27!",
+    "hours": "Sat Dec 26 & Sun Dec 27: 10:00 AM – 6:00 PM (Permanent collection & terrace FREE)",
+    "alert": "From @tobi.eulerrolle & @traveledit.official reels: Karlsplatz market closed Dec 23, but Wien Museum's free permanent gallery & Karlskirche terrace view ARE open Dec 26–27!",
+    "gmapSearch": "Wien+Museum+Karlsplatz",
+    "dirFromHotel": "https://www.google.com/maps/dir/?api=1&origin=Novotel+Wien+Hauptbahnhof&destination=Wien+Museum+Karlsplatz+Vienna&travelmode=transit"
   }
 ];
 
@@ -826,6 +906,18 @@ const CHECKLIST_ITEMS = [
     "city": "Vienna",
     "title": "Selchfleischknödel, Bosna, Schaumrollen & Vanillekipferl",
     "desc": "Smoked-meat potato dumplings, spicy Bosna sausage roll, meringue pastry horns & vanilla crescents."
+  },
+  {
+    "id": "chk-21",
+    "city": "Munich",
+    "title": "📱 Reels Pick: Alter Hof Winterhof or Bavarian Tavern",
+    "desc": "Sip winemaker Glühwein at Alter Hof (open to 10 PM) or dine at Augustiner Klosterwirt / Weisses Bräuhaus im Tal."
+  },
+  {
+    "id": "chk-22",
+    "city": "Prague",
+    "title": "📱 Reels Pick: Pork's Vodičkova, Café Louvre or U Kroka",
+    "desc": "Crispy pork knuckle 4 mins from hotel, 1902 Café Louvre hot chocolate, or U Kroka svíčková (+ Wien Museum free terrace in Vienna!)."
   }
 ];
 
